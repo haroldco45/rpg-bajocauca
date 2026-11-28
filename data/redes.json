@@ -1,15 +1,25 @@
 {
   "cuenta": "@rpg_bajocauca",
-  "revisado": "18/11/2026, 8:23 p. m.",
-  "revisadoISO": "2026-11-19T01:23:49.389Z",
+  "revisado": "27/11/2026, 9:33 p. m.",
+  "revisadoISO": "2026-11-28T02:33:47.811Z",
   "estado": {
-    "sitio": "sin respuesta, se dejan las últimas guardadas",
-    "banners": "sin respuesta, se dejan las últimas guardadas",
+    "sitio": "ok",
+    "banners": "ok",
     "youtube": "ok",
     "instagram": "sin respuesta, se dejan las últimas guardadas",
     "noticias": "ok"
   },
   "sitio": [
+    {
+      "red": "Sitio oficial",
+      "id": "rpg-7829",
+      "titulo": "La RPG-BC participó en el taller mapeo con drones ligeros, dirigido por OpenStreetMap, en el municipio de Bello, Antioquia",
+      "contentID": 7829,
+      "fecha": "2026-11-27T16:06:05.653",
+      "resumen": "Los días 19 y 20 de noviembre, la Entidad Pública Región de Planeación y Gestión del Bajo Cauca (RPG-BC) participó en el taller “Mapeo con Drones Ligeros con Herramientas Open Source”, liderado por el",
+      "enlace": "https://www.rpgbajocauca-antioquia.gov.co/noticias/la-rpgbc-participo-en-el-taller-mapeo-con-drones-ligeros",
+      "imagen": "data/redes/rpg-7829.jpg"
+    },
     {
       "red": "Sitio oficial",
       "id": "rpg-7823",
@@ -239,16 +249,6 @@
       "resumen": "Caucasia, 02 de octubre de 2024 – Redacción y Prensa/ RPGBC La Región de Planeación y Gestión del Bajo Cauca – RPGBC, en articulación con el Programa Gobernabilidad Responsable (RG) de USAID, viene",
       "enlace": "https://www.rpgbajocauca-antioquia.gov.co/noticias/fortalecimiento-de-capacidades-a-equipos-de-gobierno",
       "imagen": "data/redes/rpg-4688.jpg"
-    },
-    {
-      "red": "Sitio oficial",
-      "id": "rpg-4687",
-      "titulo": "Visita técnica sobre sitio donde se llevará a cabo importante obra para el municipio de Tarazá, Antioquia",
-      "contentID": 4687,
-      "fecha": "2024-09-30T18:47:08.887",
-      "resumen": "Septiembre, 30 de 2024 - Redacción RPGBC Realizamos recorrido con el equipo técnico de la Región de Planeación y Gestión del Bajo Cauca - RPG-GBC y la Secretaría de Planeación del municipio de",
-      "enlace": "https://www.rpgbajocauca-antioquia.gov.co/noticias/visita-tecnica-sobre-sitio-donde-se-llevara-a-cabo-importante",
-      "imagen": "data/redes/rpg-4687.jpg"
     }
   ],
   "banners": [
