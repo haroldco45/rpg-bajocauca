@@ -1,9 +1,9 @@
 {
   "cuenta": "@rpg_bajocauca",
-  "revisado": "3/12/2026, 8:43 a. m.",
-  "revisadoISO": "2026-12-03T13:43:45.113Z",
+  "revisado": "4/12/2026, 7:04 p. m.",
+  "revisadoISO": "2026-12-05T00:04:28.550Z",
   "estado": {
-    "sitio": "sin respuesta, se dejan las últimas guardadas",
+    "sitio": "ok",
     "banners": "ok",
     "youtube": "ok",
     "instagram": "sin respuesta, se dejan las últimas guardadas",
@@ -372,6 +372,14 @@
       "fecha": "2023-10-17T07:00:00.000Z",
       "enlace": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOUDJubE5WWS1VcXVBQnc2OFN2MnZ6aDRWa0YxSHR5SVI2bERzT05PQlVIdjI5NkVLSHpVU0tsZ3V2S3hQdXF3ektYVUhrRFpRdGwwZ3I4QTBFV1NQZklBeC1yaTlxdVY1ZXBWSE9vNkIzSWd3ek5PRVlBTGZtOHFfZlVpYXVDT3NHazFyemI3TTJPQ0hrUzV4ZGpwSVhCaThpaFk1TF9BUTBmX28?oc=5",
       "fuente": "Consejo de Redacción"
+    },
+    {
+      "red": "Noticia",
+      "id": "n-trd05VUTViMEZoUVE_b2M9NQ",
+      "titulo": "Foros ciudadanos, ¡Dialoguemos Bajo Cauca! - 2023 - YouTube",
+      "fecha": "2023-10-09T07:00:00.000Z",
+      "enlace": "https://news.google.com/rss/articles/CBMiQkFVX3lxTFBHSV84enBWS0tXM2xGc1hDb3hwQ3BqQmJGWnF0Zmt6ZktpYy04Q0Y5WjZhejAwZW01ekkwNUQ5b0FhQQ?oc=5",
+      "fuente": "YouTube"
     },
     {
       "red": "Noticia",
