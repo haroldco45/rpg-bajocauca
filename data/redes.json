@@ -1,7 +1,7 @@
 {
   "cuenta": "@rpg_bajocauca",
-  "revisado": "7/12/2026, 9:02 a. m.",
-  "revisadoISO": "2026-12-07T14:02:29.435Z",
+  "revisado": "10/12/2026, 3:06 p. m.",
+  "revisadoISO": "2026-12-10T20:06:43.640Z",
   "estado": {
     "sitio": "ok",
     "banners": "ok",
@@ -212,6 +212,16 @@
     },
     {
       "red": "Sitio oficial",
+      "id": "rpg-6763",
+      "titulo": "El municipio de Caucasia avanza hacia la implementación de la Política Pública de Educación Ambiental - PEAM",
+      "contentID": 6763,
+      "fecha": "2025-11-21T12:04:01.803",
+      "resumen": "El 20 de noviembre de 2025 se dieron cita en Caucasia las organizaciones encargadas de desarrollar acciones de tipo ambiental, quienes participaron de la jornada de fortalecimiento del Comité",
+      "enlace": "https://www.rpgbajocauca-antioquia.gov.co/noticias/el-municipio-de-caucasia-avanza-hacia-la-implementacion",
+      "imagen": "data/redes/rpg-6763.jpg"
+    },
+    {
+      "red": "Sitio oficial",
       "id": "rpg-4691",
       "titulo": "Estudiantes de la zona urbana y rural del municipio de San Martín, Cesar, cuentan con rutas de transporte escolar",
       "contentID": 4691,
@@ -239,25 +249,15 @@
       "resumen": "Con la presencia del Ministro de Minas y Energía, Andrés Camacho Morales, la Viceministra Johana Rocha; y el acompañamiento de los Ministerios de Agricultura, Ambiente, Interior, Defensa, y",
       "enlace": "https://www.rpgbajocauca-antioquia.gov.co/noticias/en-caucasia-ministro-de-minas-y-energia-firmo-resolucion",
       "imagen": "data/redes/rpg-4689.jpg"
-    },
-    {
-      "red": "Sitio oficial",
-      "id": "rpg-4688",
-      "titulo": "Fortalecimiento de capacidades a equipos de gobierno de las Entidades Territoriales del Bajo Cauca",
-      "contentID": 4688,
-      "fecha": "2024-10-02T11:42:27.733",
-      "resumen": "Caucasia, 02 de octubre de 2024 – Redacción y Prensa/ RPGBC La Región de Planeación y Gestión del Bajo Cauca – RPGBC, en articulación con el Programa Gobernabilidad Responsable (RG) de USAID, viene",
-      "enlace": "https://www.rpgbajocauca-antioquia.gov.co/noticias/fortalecimiento-de-capacidades-a-equipos-de-gobierno",
-      "imagen": "data/redes/rpg-4688.jpg"
     }
   ],
   "banners": [
     {
-      "id": "b-1050",
-      "imagen": "data/redes/b-1050-9634jpg.jpg",
-      "original": "https://region-de-planeacion-y-gestion-del-bajo-cauca.micolombiadigital.gov.co/sites/region-de-planeacion-y-gestion-del-bajo-cauca/content/files/000193/9634.jpg",
-      "titulo": "El Bajo Cauca construye su identidad: una marca territorial que nace de su gente",
-      "enlace": "https://www.rpgbajocauca-antioquia.gov.co/noticias/el-bajo-cauca-construye-su-identidad-una-marca-territorial"
+      "id": "b-4",
+      "imagen": "data/redes/b-4-9706jpg.jpg",
+      "original": "https://region-de-planeacion-y-gestion-del-bajo-cauca.micolombiadigital.gov.co/sites/region-de-planeacion-y-gestion-del-bajo-cauca/content/files/000195/9706.jpg",
+      "titulo": "Cuarta edición del Boletín de Gestión de Oportuniades del Bajo Cauca Antioqueño",
+      "enlace": "https://www.rpgbajocauca-antioquia.gov.co/noticias/descubre-la-4ta-edicion-del-boletin-de-gestion-de-oportunidades"
     },
     {
       "id": "b-12",
@@ -380,14 +380,6 @@
       "fecha": "2023-10-17T07:00:00.000Z",
       "enlace": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOUDJubE5WWS1VcXVBQnc2OFN2MnZ6aDRWa0YxSHR5SVI2bERzT05PQlVIdjI5NkVLSHpVU0tsZ3V2S3hQdXF3ektYVUhrRFpRdGwwZ3I4QTBFV1NQZklBeC1yaTlxdVY1ZXBWSE9vNkIzSWd3ek5PRVlBTGZtOHFfZlVpYXVDT3NHazFyemI3TTJPQ0hrUzV4ZGpwSVhCaThpaFk1TF9BUTBmX28?oc=5",
       "fuente": "Consejo de Redacción"
-    },
-    {
-      "red": "Noticia",
-      "id": "n-trd05VUTViMEZoUVE_b2M9NQ",
-      "titulo": "Foros ciudadanos, ¡Dialoguemos Bajo Cauca! - 2023 - YouTube",
-      "fecha": "2023-10-09T07:00:00.000Z",
-      "enlace": "https://news.google.com/rss/articles/CBMiQkFVX3lxTFBHSV84enBWS0tXM2xGc1hDb3hwQ3BqQmJGWnF0Zmt6ZktpYy04Q0Y5WjZhejAwZW01ekkwNUQ5b0FhQQ?oc=5",
-      "fuente": "YouTube"
     }
   ],
   "manual": [
